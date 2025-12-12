@@ -1,0 +1,18 @@
+# Visual Studio / MAUI
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# WebView2 cache
+*.WebView2/
+
+# JetBrains / Rider
+.idea/
+
+# OS files
+*.DS_Store
+Thumbs.db
